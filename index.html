@@ -20,9 +20,10 @@
       font-size: 16px;
       line-height: 1.5;
       background-color: #0f0f12;
-      background-image: radial-gradient(circle, rgba(215, 249, 6, 0.15) 1px, transparent 1.2px);
-      background-size: 40px 40px;
-      background-position: center;
+      background-image: radial-gradient(circle, rgba(215, 249, 6, 0.13) 1px, transparent 1.2px);
+      background-size: 28px 28px;
+      background-position: 0 0;
+      background-attachment: fixed;
       color: #e4e4e7;
       display: flex;
       flex-direction: column;
@@ -37,9 +38,10 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background-image: radial-gradient(circle, rgba(215, 249, 6, 0.72) 1px, transparent 1.2px);
-      background-size: 40px 40px;
-      background-position: center;
+      background-image: radial-gradient(circle, rgba(215, 249, 6, 0.68) 1px, transparent 1.2px);
+      background-size: 28px 28px;
+      background-position: 0 0;
+      background-attachment: fixed;
       -webkit-mask-image: radial-gradient(circle 150px at var(--pointer-x) var(--pointer-y), #000 0%, rgba(0, 0, 0, 0.85) 35%, transparent 100%);
       mask-image: radial-gradient(circle 150px at var(--pointer-x) var(--pointer-y), #000 0%, rgba(0, 0, 0, 0.85) 35%, transparent 100%);
       opacity: var(--pointer-grid-opacity);
@@ -69,7 +71,7 @@
       flex-direction: column;
       gap: 0.75rem;
     }
-    a {
+    nav a {
       display: flex;
       align-items: center;
       gap: 1rem;
@@ -83,11 +85,11 @@
       text-align: left;
       transition: border-color 0.2s, background 0.2s;
     }
-    a:hover {
+    nav a:hover {
       border-color: #D7F906;
       background: #1c1c20;
     }
-    a .card-icon {
+    nav a .card-icon {
       flex-shrink: 0;
       width: 40px;
       height: 40px;
@@ -98,23 +100,23 @@
       align-items: center;
       justify-content: center;
     }
-    a:hover .card-icon {
+    nav a:hover .card-icon {
       background: #D7F906;
       box-shadow: 0 0 0 1px rgba(215, 249, 6, 0.8), 0 6px 14px rgba(0, 0, 0, 0.6);
     }
-    a .card-icon img {
+    nav a .card-icon img {
       width: 24px;
       height: 24px;
       display: block;
       filter: brightness(0) invert(1);
     }
-    a:hover .card-icon img {
+    nav a:hover .card-icon img {
       filter: brightness(0);
     }
-    a .card-text {
+    nav a .card-text {
       min-width: 0;
     }
-    a span {
+    nav a span {
       display: block;
       font-size: 0.8125rem;
       font-weight: 400;
@@ -147,6 +149,9 @@
         display: none;
       }
     }
+.github-star { display: flex; align-items: center; gap: .4rem; width: fit-content; margin: .6rem auto 0; color: #b4b4bb; font: 400 .82rem/1.6 "JetBrains Mono", monospace; text-decoration: none; }
+.github-star > svg { display: block; width: 1.4rem; height: 1.4rem; flex: none; transform: translateY(-2px); }
+.github-star:hover, .github-star:focus-visible { color: #D7F906; }
   </style>
 </head>
 <body>
@@ -182,7 +187,9 @@
         </span>
       </a>
     </nav>
-    <footer class="footer">&gt;<span class="cursor-blink">_</span> inder</footer>
+    <footer class="footer">&gt;<span class="cursor-blink">_</span> inder
+      <a class="github-star" target="_blank" rel="noopener noreferrer" href="https://github.com/inderstudio/inderstudio.github.io"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="m12 3 2.6 6.4 6.9.5-5.3 4.5 1.7 6.6-5.9-3.7L6.1 21l1.7-6.6-5.3-4.5 6.9-.5Z"/></svg> Star this collection on GitHub</a>
+    </footer>
   </div>
   <script>
     const canUsePointerGrid = window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches;
